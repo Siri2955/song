@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Advance Birthday Surprise 🎉</title>
+<audio id="bgMusic">
+  <source src="Dude-Metro-Proposal-BGM.mp3">
+</audio>
+<style>
+    body { 
+        font-family: Arial, sans-serif; 
+        background: linear-gradient(135deg, #89f7fe, #66a6ff); 
+        color: #fff; 
+        text-align: center; 
+        padding: 20px; 
+        transition: all 0.5s ease;
+    }
+    h1 { font-size: 2em; margin-top: 50px; text-shadow: 2px 2px #0003; }
+    .message { margin: 20px 0; font-size: 1.2em; }
+    button { 
+        padding: 15px 30px; 
+        font-size: 1.2em; 
+        margin-top: 20px; 
+        cursor: pointer; 
+        border-radius: 10px; 
+        border: none; 
+        background: #1e90ff; 
+        color: white; 
+        box-shadow: 2px 2px 10px rgba(0,0,0,0.2);
+    }
+    button:hover { background: #4169e1; }
+</style>
+</head>
+<body>
+
+<h1>👀 Hey Rajive...</h1>
+<p class="message">Idi <b>advance birthday surprise</b> 😏❤️</p>
+
+<!-- Start button -->
+<button id="startBtn">
+🎉 Start Your Birthday Surprise 🎉
+</button>
+
+<!-- Quiz 1 -->
+<div id="quiz1" style="display:none;">
+<p class="message">Q1️⃣ Who is the most special boy today?</p>
+<button onclick="nextQuiz('quiz2')">a) Rajive</button>
+<button onclick="nextQuiz('quiz2')">b) Rajive</button>
+<button onclick="nextQuiz('quiz2')">c) Rajive</button>
+<button onclick="nextQuiz('quiz2')">d) All of the above 😜</button>
+</div>
+
+<!-- Quiz 2 -->
+<div id="quiz2" style="display:none;">
+<p class="message">Q2️⃣ Why is 21st January special?</p>
+<button onclick="nextQuiz('quiz3')">a) Rajive birthday 🎂</button>
+<button onclick="nextQuiz('quiz3')">b) Best day ever 😎</button>
+<button onclick="nextQuiz('quiz3')">c) Someone made this with love 💻❤️</button>
+<button onclick="nextQuiz('quiz3')">d) All 💖</button>
+</div>
+
+<!-- Quiz 3 -->
+<div id="quiz3" style="display:none;">
+<p class="message">Q3️⃣ What do we wish you the most?</p>
+<button onclick="nextQuiz('quiz4')">a) Happiness & love 💖</button>
+<button onclick="nextQuiz('quiz4')">b) Lots of cake 🎂</button>
+<button onclick="nextQuiz('quiz4')">c) Success in life ✨</button>
+<button onclick="nextQuiz('quiz4')">d) All of the above 😎</button>
+</div>
+
+<!-- Quiz 4 -->
+<div id="quiz4" style="display:none;">
+<p class="message">Q4️⃣ Who loves Rajive the most?</p>
+<button onclick="nextQuiz('quiz5')">a) Me 😏</button>
+<button onclick="nextQuiz('quiz5')">b) Me again ❤️</button>
+<button onclick="nextQuiz('quiz5')">c) Also me 😎</button>
+<button onclick="nextQuiz('quiz5')">d) All of the above 💖</button>
+</div>
+
+
+<!-- Quiz 5 -->
+<div id="quiz5" style="display:none;">
+<p class="message">Q5️⃣ How much do we love Rajive?</p>
+<button onclick="showFinal()">a) A lot 💖</button>
+<button onclick="showFinal()">b) More than cake 🎂</button>
+<button onclick="showFinal()">c) To the moon 🌙</button>
+<button onclick="showFinal()">d) All of the above 😎</button>
+</div>
+
+<!-- Birthday note -->
+<div id="final" style="display:none;">
+<p class="message">
+💖✨💖✨💖✨💖✨💖<br><br>
+Dear Rajive ❤️,<br><br>
+Ee wishes <b>advance ga start ayyayi</b>,<br>
+kani love matram full-on present 💕<br><br>
+21st January antey just date kadu,<br>
+adi <b>nuvvu puttina magical day</b> 🥹🎂<br><br>
+Nee smile simple,<br>
+kani adi heart lo direct ga hit ❤️<br>
+Nee presence calm,<br>
+kani adi chala special feeling 😌<br><br>
+Life lo entha busy ayina,<br>
+nee happiness always important 💻✨<br><br>
+Always smile.<br>
+Always shine.<br>
+And never forget…<br><br>
+💖 You are truly loved 💖<br><br>
+🎉🎂 ADVANCE HAPPY BIRTHDAY RAJIVE 🎂🎉<br>
+— with lots of love
+</p>
+</div>
+
+<script>
+document.getElementById('startBtn').onclick = function() {
+    document.getElementById('startBtn').style.display = 'none';
+    document.getElementById('quiz1').style.display = 'block';
+};
+
+function nextQuiz(nextId) {
+    // Hide all quizzes
+    document.getElementById('quiz1').style.display = 'none';
+    document.getElementById('quiz2').style.display = 'none';
+    document.getElementById('quiz3').style.display = 'none';
+    document.getElementById('quiz4').style.display = 'none';
+    document.getElementById('quiz5').style.display = 'none';
+    // Show next quiz
+    document.getElementById(nextId).style.display = 'block';
+}
+
+function showFinal() {
+    // Hide all quizzes
+    document.getElementById('quiz1').style.display = 'none';
+    document.getElementById('quiz2').style.display = 'none';
+    document.getElementById('quiz3').style.display = 'none';
+    document.getElementById('quiz4').style.display = 'none';
+    document.getElementById('quiz5').style.display = 'none';
+    // Show final note
+    document.getElementById('final').style.display = 'block';
+    // Play music
+    document.getElementById('bgMusic').play();
+}
+</script>
+
+</body>
+</html>
